@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PowerShare | Notifications</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/notification.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">PowerShare ⚡</a>
+
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="share-credit.html">Share Credit</a>
+                <a href="emergency.html">Emergency</a>
+                <a href="notification.html" class="active">Notifications</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="notification-container">
+
+        <section class="notification-header">
+
+            <div>
+                <h1>Notifications</h1>
+
+                <p>
+                    Stay updated on your PowerShare activities
+                    and community assistance.
+                </p>
+            </div>
+
+            <div class="notification-actions">
+                <button id="markAllReadBtn" class="mark-read-btn">
+                    Mark All as Read
+                </button>
+
+                <button id="clearNotificationsBtn" class="clear-btn">
+                    Clear All
+                </button>
+            </div>
+
+        </section>
+
+
+        <section class="notification-stats">
+
+            <div class="notification-stat-card">
+                <h3>Total Notifications</h3>
+                <h2 id="totalNotifications">0</h2>
+            </div>
+
+            <div class="notification-stat-card">
+                <h3>Unread Notifications</h3>
+                <h2 id="unreadNotifications">0</h2>
+            </div>
+
+            <div class="notification-stat-card">
+                <h3>Read Notifications</h3>
+                <h2 id="readNotifications">0</h2>
+            </div>
+
+        </section>
+
+        <section class="notification-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="unread">
+                Unread
+            </button>
+
+            <button class="filter-btn" data-filter="emergency">
+                Emergency
+            </button>
+
+            <button class="filter-btn" data-filter="credit">
+                Credit Sharing
+            </button>
+
+            <button class="filter-btn" data-filter="transaction">
+                Transactions
+            </button>
+
+        </section>
+
+        <section class="notification-section">
+
+            <div class="notification-list" id="notificationList">
+
+                <div class="empty-notifications">
+                    <div class="empty-icon">🔔</div>
+
+                    <h3>No Notifications Yet</h3>
+
+                    <p>
+                        Your PowerShare updates will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 PowerShare.
+            Building a community that shares electricity credit.
+        </p>
+    </footer>
+
+    <script src="js/notification.js"></script>
+
+</body>
+</html>

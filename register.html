@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Create your PowerShare account and join a community supporting electricity credit assistance.">
+
+    <title>Create Account | PowerShare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body class="auth-page">
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">⚡</span>
+                PowerShare
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="login.html" class="btn btn-outline">
+                    Login
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="auth-main">
+
+        <div class="auth-container">
+
+            <!-- Left Information Section -->
+            <section class="auth-info">
+
+                <span class="badge">
+                    ⚡ Join PowerShare
+                </span>
+
+                <h1>
+                    Together, We Keep
+                    <span>Power Within Reach.</span>
+                </h1>
+
+                <p>
+                    Create your account and become part of a community
+                    that supports electricity credit assistance during
+                    emergencies.
+                </p>
+
+                <div class="auth-benefits">
+
+                    <div class="auth-benefit">
+                        <span>✓</span>
+                        <p>Request electricity assistance when needed</p>
+                    </div>
+
+                    <div class="auth-benefit">
+                        <span>✓</span>
+                        <p>Offer support to other community members</p>
+                    </div>
+
+                    <div class="auth-benefit">
+                        <span>✓</span>
+                        <p>Track your assistance requests and activities</p>
+                    </div>
+
+                </div>
+
+                <div class="auth-info-card">
+                    <span class="energy-icon">⚡</span>
+
+                    <div>
+                        <strong>Community Powered</strong>
+                        <p>Small contributions can make a difference.</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Registration Form -->
+            <section class="auth-form-section">
+
+                <div class="auth-form-header">
+
+                    <span class="section-label">GET STARTED</span>
+
+                    <h2>Create Your Account</h2>
+
+                    <p>
+                        Enter your details to join PowerShare.
+                    </p>
+
+                </div>
+
+                <form id="registerForm" class="auth-form">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="07XXXXXXXX"
+                            autocomplete="tel"
+                            pattern="^(07|01)[0-9]{8}$"
+                            title="Enter a valid Kenyan mobile number, e.g. 0712345678"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="location">Location</label>
+
+                        <input
+                            type="text"
+                            id="location"
+                            name="location"
+                            placeholder="e.g. Eldoret, Kenya"
+                            autocomplete="address-level2"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-toggle-password="password"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                        <small>Use at least 8 characters.</small>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                data-toggle-password="confirmPassword"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+                    </div>
+
+
+                    <label class="terms-label">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required
+                        >
+
+                        <span>
+                            I agree to the PowerShare terms and
+                            understand that this is a community
+                            electricity assistance platform.
+                        </span>
+
+                    </label>
+
+
+                    <button type="submit" class="btn btn-primary auth-submit">
+                        Create Account →
+                    </button>
+
+                    <p id="registerMessage" class="form-message"></p>
+
+                </form>
+
+
+                <div class="auth-footer">
+
+                    Already have an account?
+
+                    <a href="login.html">Login here</a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer auth-footer-bottom">
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="year"></span> PowerShare.
+                Academic project prototype.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

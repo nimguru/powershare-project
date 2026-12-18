@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PowerShare | Emergency Assistance</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/emergency.css">
+</head>
+
+<body>
+
+   <header>
+       
+        <nav>
+            <a href="index.html" class="logo">PowerShare ⚡</a>
+
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="share-credit.html">Share Credit</a>
+                <a href="emergency.html" class="active">Emergency</a>
+            </div>
+        </nav>
+      
+    </header>
+    
+
+    <section class="emergency-hero">
+        <div class="hero-content">
+            <span class="emergency-tag">URGENT ASSISTANCE</span>
+
+            <h1>Electricity Emergency Support</h1>
+
+            <p>
+                Facing an unexpected power shortage?
+                Request emergency electricity credit and connect
+                with people willing to help.
+            </p>
+
+            <a href="#emergency-form" class="emergency-hero-btn">
+                Request Emergency Help
+            </a>
+
+
+        </div>
+       
+
+    </section>
+
+    
+    <main class="emergency-container">
+
+        
+        <section class="emergency-info">
+
+            <div class="info-card">
+                <div class="info-icon">⚡</div>
+
+                <h3>Quick Assistance</h3>
+
+                <p>
+                    Submit your emergency request and let the
+                    PowerShare community know you need help.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🤝</div>
+
+                <h3>Community Support</h3>
+
+                <p>
+                    Connect with people who may be able to
+                    share electricity credit with you.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🔒</div>
+
+                <h3>Responsible Sharing</h3>
+
+                <p>
+                    Share only the information needed to explain
+                    your emergency and receive assistance.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="emergency-form-section" id="emergency-form">
+
+            <div class="form-heading">
+                <h2>Request Emergency Assistance</h2>
+
+                <p>
+                    Fill in the details below so the community
+                    can understand your situation.
+                </p>
+            </div>
+
+            <form id="emergencyForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="emergencyType">Emergency Type</label>
+
+                    <select id="emergencyType" name="emergencyType" required>
+
+                        <option value="">Select emergency type</option>
+
+                        <option value="Medical Emergency">
+                            Medical Emergency
+                        </option>
+
+                        <option value="Power Disconnection">
+                            Power Disconnection
+                        </option>
+
+                        <option value="Financial Hardship">
+                            Financial Hardship
+                        </option>
+
+                        <option value="Household Emergency">
+                            Household Emergency
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="urgency">Urgency Level</label>
+
+                    <select id="urgency" name="urgency" required>
+
+                        <option value="">Select urgency</option>
+
+                        <option value="Critical">
+                            Critical - Immediate assistance needed
+                        </option>
+
+                        <option value="High">
+                            High - Assistance needed soon
+                        </option>
+
+                        <option value="Moderate">
+                            Moderate - Assistance needed when possible
+                        </option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="creditAmount">
+                        Electricity Credit Needed (KSh)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="creditAmount"
+                        name="creditAmount"
+                        placeholder="Enter amount needed"
+                        min="1"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        name="location"
+                        placeholder="Enter your town or area"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="description">
+                        Explain Your Emergency
+                    </label>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="5"
+                        placeholder="Briefly explain why you need emergency assistance..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="consent"
+                        name="consent"
+                        required
+                    >
+
+                    <label for="consent">
+                        I confirm that the information provided is
+                        accurate and I agree to share my request
+                        with the PowerShare community.
+                    </label>
+
+                </div>
+
+                <button type="submit" class="emergency-submit-btn">
+                    Submit Emergency Request
+                </button>
+
+                <p class="form-note">
+                    PowerShare connects people willing to help.
+                    Assistance is not guaranteed.
+                </p>
+
+                <div id="emergencyMessage" class="emergency-message"></div>
+
+            </form>
+
+        </section>
+
+        <section class="recent-emergencies">
+
+            <div class="recent-heading">
+                <h2>Recent Emergency Requests</h2>
+
+                <p>
+                    View requests submitted by members of the community.
+                </p>
+            </div>
+
+            <div class="emergency-list" id="emergencyList">
+
+                <div class="empty-emergency">
+                    <p>No emergency requests to display yet.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 PowerShare.
+          Academic prototype
+        </p>
+    </footer>
+
+    <script src="js/emergency.js"></script>
+
+</body>
+</html>

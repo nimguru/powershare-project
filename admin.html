@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerShare | Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+
+    
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="index.html" class="logo">PowerShare ⚡</a>
+        <div>
+            <a href="dashboard.html">User Dashboard</a>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+</header>
+
+<main class="admin-container">
+
+    <div class="admin-header">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p>Monitor users, electricity assistance and credit transactions.</p>
+        </div>
+        <h3>Administrator</h3>
+    </div>
+
+    <section class="admin-stats">
+
+        <div class="stat-card">
+            <h3>Total Registered Users</h3>
+            <h2 id="totalUsers">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Assistance Requests</h3>
+            <h2 id="totalRequests">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Credit Sharing Offers</h3>
+            <h2 id="totalOffers">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Transactions</h3>
+            <h2 id="totalTransactions">0</h2>
+        </div>
+
+    </section>
+
+    <section class="admin-section">
+        <h2>Registered Users</h2>
+
+        <input
+            type="text"
+            class="admin-search"
+            id="userSearch"
+            placeholder="Search users..."
+            oninput="searchUsers()"
+        >
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Account Type</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="usersTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="admin-section">
+        <h2>Assistance Requests</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Credit Requested</th>
+                        <th>Reason</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="requestsTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="admin-section">
+        <h2>Credit Sharing Offers</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>User</th>
+                        <th>Credit Offered</th>
+                        <th>Message</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="offersTable"></tbody>
+        </table>
+        </div>
+    </section>
+
+    <section class="admin-section">
+        <h2>Recent Transactions</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sender</th>
+                        <th>Receiver</th>
+                        <th>Credit</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="transactionsTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

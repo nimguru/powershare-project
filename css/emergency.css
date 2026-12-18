@@ -1,0 +1,455 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background, #f7faf8);
+    color: var(--text, #263548);
+    line-height: 1.2;
+}
+
+
+header {
+    background: var(--white, #ffffff);
+    color: var(--navy, #142b45);
+    padding: 15px 5%;
+    border-bottom: 1px solid var(--border, #e5ebe7);
+    box-shadow: 0 3px 10px rgba(20, 43, 69, 0.04);
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--navy, #142b45);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--navy, #142b45);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary, #16834a);
+}
+
+
+/* =========================
+   EMERGENCY HERO
+========================= */
+
+.emergency-hero {
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            #e1f4e7 0,
+            transparent 35%
+        ),
+        linear-gradient(135deg, #f8fcf9, #eef8f1);
+
+    color: var(--navy, #142b45);
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.emergency-tag {
+    display: inline-block;
+    background: #e2f4e8;
+    color: var(--primary-dark, #106639);
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.emergency-hero h1 {
+    font-size: clamp(32px, 4vw, 45px);
+    color: var(--navy, #142b45);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.emergency-hero p {
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: var(--muted, #687789);
+}
+
+.emergency-hero-btn {
+    display: inline-block;
+    background: var(--primary, #16834a);
+    color: var(--white, #ffffff);
+    padding: 14px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 1px solid var(--primary, #16834a);
+}
+
+.emergency-hero-btn:hover {
+    background: var(--primary-dark, #106639);
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   EMERGENCY CONTAINER
+========================= */
+
+.emergency-container {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+
+/* =========================
+   INFORMATION CARDS
+========================= */
+
+.emergency-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.info-card {
+    background: var(--white, #ffffff);
+    padding: 30px;
+    border: 1px solid var(--border, #e5ebe7);
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(20, 43, 69, 0.04);
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    color: var(--navy, #142b45);
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.info-card p {
+    color: var(--muted, #687789);
+    font-size: 14px;
+}
+
+
+/* =========================
+   EMERGENCY FORM
+========================= */
+
+.emergency-form-section {
+    background: var(--white, #ffffff);
+    padding: 45px;
+    border: 1px solid var(--border, #e5ebe7);
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(20, 43, 69, 0.05);
+    max-width: 850px;
+    margin: 0 auto 60px;
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.form-heading h2 {
+    color: var(--navy, #142b45);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.form-heading p {
+    color: var(--muted, #687789);
+    font-size: 15px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--navy, #142b45);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border, #e5ebe7);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text, #263548);
+    background: var(--white, #ffffff);
+    outline: none;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary, #16834a);
+    box-shadow: 0 0 0 3px rgba(22, 131, 74, 0.10);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+
+/* =========================
+   CONSENT CHECKBOX
+========================= */
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.checkbox-group input {
+    width: 18px;
+    height: 18px;
+    margin-top: 4px;
+    accent-color: var(--primary, #16834a);
+    flex-shrink: 0;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    font-size: 13px;
+    color: var(--muted, #687789);
+}
+
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.emergency-submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--primary, #16834a);
+    border-radius: 7px;
+    background: var(--primary, #16834a);
+    color: var(--white, #ffffff);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.emergency-submit-btn:hover {
+    background: var(--primary-dark, #106639);
+}
+
+.form-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted, #687789);
+    margin-top: 15px;
+}
+
+
+/* =========================
+   FORM MESSAGE
+========================= */
+
+.emergency-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    display: none;
+    font-size: 14px;
+    text-align: center;
+}
+
+.emergency-message.success {
+    display: block;
+    background: #e2f4e8;
+    color: var(--primary-dark, #106639);
+    border: 1px solid #c9dfd0;
+}
+
+.emergency-message.error {
+    display: block;
+    background: #fdf0e8;
+    color: #8a4521;
+    border: 1px solid #f0d5c2;
+}
+
+
+/* =========================
+   RECENT EMERGENCY REQUESTS
+========================= */
+
+.recent-emergencies {
+    margin-bottom: 60px;
+}
+
+.recent-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.recent-heading h2 {
+    color: var(--navy, #142b45);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.recent-heading p {
+    color: var(--muted, #687789);
+}
+
+.emergency-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.empty-emergency {
+    grid-column: 1 / -1;
+    background: var(--white, #ffffff);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    color: var(--muted, #687789);
+    border: 1px solid var(--border, #e5ebe7);
+    box-shadow: 0 4px 15px rgba(20, 43, 69, 0.04);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: var(--white, #ffffff);
+    color: var(--navy, #142b45);
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 14px;
+    border-top: 1px solid var(--border, #e5ebe7);
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .emergency-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .emergency-hero h1 {
+        font-size: 34px;
+    }
+
+    .emergency-form-section {
+        padding: 35px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .emergency-hero {
+        padding: 60px 20px;
+    }
+
+    .emergency-hero h1 {
+        font-size: 28px;
+    }
+
+    .emergency-hero p {
+        font-size: 15px;
+    }
+
+    .emergency-info {
+        grid-template-columns: 1fr;
+    }
+
+    .emergency-form-section {
+        padding: 25px 20px;
+    }
+
+    .form-heading h2 {
+        font-size: 23px;
+    }
+
+    .emergency-list {
+        grid-template-columns: 1fr;
+    }
+
+    .recent-heading h2 {
+        font-size: 24px;
+    }
+
+}
